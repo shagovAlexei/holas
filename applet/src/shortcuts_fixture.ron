@@ -1,0 +1,22 @@
+{
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "v",
+        description: Some("Clip Keep"),
+    ): Spawn("flatpak run io.github.marcelogomes90.cosmic-ext-applet-clip-keep --toggle"),
+    (
+        modifiers: [
+            Super,
+        ],
+    ): System(Launcher),
+    (
+        modifiers: [
+            Ctrl,
+            Shift,
+        ],
+        key: "space",
+        description: Some("holas (dictation, swallowed)"),
+    ): Spawn("true"),
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.shagovAlexei.holas</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <project_group>COSMIC</project_group>
+  <developer_name>Shagov Alexei</developer_name>
+  <developer id="io.github.shagovalexei">
+    <name>Shagov Alexei</name>
+  </developer>
+  <update_contact>shagov.alexei@gmail.com</update_contact>
+  <url type="homepage">https://github.com/shagovAlexei/holas</url>
+  <url type="bugtracker">https://github.com/shagovAlexei/holas/issues</url>
+  <url type="help">https://github.com/shagovAlexei/holas#readme</url>
+  <url type="vcs-browser">https://github.com/shagovAlexei/holas</url>
+  <name>holas</name>
+  <summary>Offline push-to-talk dictation</summary>
+  <summary xml:lang="ru">Офлайн-диктовка по зажатой клавише</summary>
+  <description>
+    <p>Hold a hotkey, speak, release: Russian text with punctuation is pasted where the cursor is. Recognition runs on your CPU (GigaAM v3), nothing leaves the computer.</p>
+    <p xml:lang="ru">Зажмите клавишу, говорите, отпустите — русский текст с пунктуацией вставится туда, где курсор. Распознавание на вашем процессоре (GigaAM v3), ничего не уходит в сеть.</p>
+    <p>Needs keyboard access (the input group); see the README. The speech model (about 220 MB) is downloaded on first start. GigaAM is licensed for non-commercial use only.</p>
+    <p xml:lang="ru">Нужен доступ к клавиатуре (группа input); см. README. Модель распознавания (около 220 МБ) скачивается при первом запуске. Лицензия GigaAM — только для некоммерческого использования.</p>
+  </description>
+  <launchable type="desktop-id">io.github.shagovAlexei.holas.desktop</launchable>
+  <icon type="stock">io.github.shagovAlexei.holas</icon>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/shagovAlexei/holas/main/res/screenshots/settings.png</image>
+      <caption>Settings</caption>
+      <caption xml:lang="ru">Настройки</caption>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1" />
+  <provides>
+    <id>com.system76.CosmicApplet</id>
+    <binary>holas-applet</binary>
+    <binary>holas</binary>
+  </provides>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <releases>
+    <release version="0.1.0" date="2026-12-02">
+      <description>
+        <p>First release: push-to-talk dictation, dictionary, post-processing command, panel applet and settings window. The applet starts the background service.</p>
+      </description>
+    </release>
+  </releases>
+</component>

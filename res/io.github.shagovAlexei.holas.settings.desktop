@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=holas Settings
+Name[ru]=Настройки holas
+Comment=Dictation hotkeys, dictionary and help
+Comment[ru]=Горячие клавиши диктовки, словарь и помощь
+Exec=holas-applet --settings
+Terminal=false
+Type=Application
+Icon=io.github.shagovAlexei.holas
+Categories=Settings;
+Keywords=dictation;speech;voice;диктовка;речь;голос;

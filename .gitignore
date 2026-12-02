@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.superpowers/
+applet/target/
+.flatpak-build/
+tests/data/phrase.wav
+CLAUDE.md
+docs/
+TODO.md

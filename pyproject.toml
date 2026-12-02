@@ -1,0 +1,29 @@
+[project]
+name = "holas"
+version = "0.1.0"
+description = "Offline push-to-talk dictation for Linux (Wayland)"
+readme = "README.md"
+authors = [
+    { name = "Alexei Shagov", email = "shagov.alexei@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "evdev>=2.0.0",
+    "numpy>=2.5.5",
+    "onnx-asr[cpu,hub]>=0.12.0",
+]
+
+[project.scripts]
+holas = "holas.main:main"
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+markers = ["slow: needs the downloaded ASR model"]

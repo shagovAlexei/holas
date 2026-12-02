@@ -1,0 +1,27 @@
+[package]
+name = "holas-applet"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+authors = ["Shagov Alexei <shagov.alexei@gmail.com>"]
+description = "COSMIC panel applet for holas offline dictation"
+
+[dependencies]
+i18n-embed = { version = "0.16", features = ["fluent-system", "desktop-requester"] }
+i18n-embed-fl = "0.10"
+rust-embed = "8"
+toml = "0.8"
+toml_edit = "0.22"
+log = "0.4"
+simple_logger = "5"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "process"] }
+
+# libcosmic is pinned in Cargo.lock (ef490df50b0a05a21c494c3f75737581bf0b39d9), not with `rev`
+# (cosmic-panel-config pulls it without a rev). Move it: cargo update -p libcosmic --precise <commit>
+[dependencies.libcosmic]
+git = "https://github.com/pop-os/libcosmic"
+default-features = false
+features = ["applet", "tokio", "wayland", "winit", "process", "single-instance", "about"]
+
+[profile.release]
+lto = "thin"
